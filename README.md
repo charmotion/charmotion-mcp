@@ -12,6 +12,8 @@ https://charmotion.app/mcp
 - OAuth sign-in (dynamic client registration), no API key
 - Guide search works without an account
 
+Listed in the official MCP Registry as `app.charmotion/charmotion`.
+
 Full docs: [charmotion.app/mcp-server](https://charmotion.app/mcp-server)
 
 ## Connect

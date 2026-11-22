@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.charmotion/charmotion",
+  "title": "Charmotion",
+  "description": "Design characters and logos with AI and turn them into interactive Rive animations and video.",
+  "websiteUrl": "https://charmotion.app/mcp-server",
+  "repository": {
+    "url": "https://github.com/charmotion/charmotion-mcp",
+    "source": "github"
+  },
+  "version": "1.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://charmotion.app/mcp"
+    }
+  ]
+}
