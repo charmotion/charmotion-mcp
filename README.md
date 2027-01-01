@@ -74,15 +74,20 @@ Any other MCP client that supports remote servers and OAuth sign-in can use the 
 | `export_videos` | Exports a character's videos: MP4 (1080x1080, 60 fps), the 9:16 launch MP4, transparent WebM and MOV, GIF. | Yes |
 | `start_motion` | Suggests concepts for a logo animation: a website hero loop or an app launch animation. | Yes |
 | `build_motion` / `get_motion` / `refine_motion` | Builds the chosen logo animation, shows its live preview, code per platform and downloads, and applies changes. | Yes |
+| `design_game_character` / `redesign_game_character` | Draws a 3D game character's picture from a description or your own picture, and changes it until you like it. | Yes |
+| `build_game_character` | Turns the picture you approved into a rigged 3D character with ten moves: GLB, FBX and a sprite sheet. | Yes |
+| `add_game_move` | Adds a move you describe. | Yes |
+| `get_game_character` / `list_game_characters` | Progress, then download links and integration notes for Three.js, Godot, Unity, Unreal and Phaser. | Yes |
 | `get_account` | The connected account, its plan and the credits left this period. | Yes |
 
-Guide search works without an account. Logo concepts and video exports use nothing. AI designs, character animations and logo animation builds use credits from your Charmotion plan (failed or stopped builds give them back), and the assistant asks before each one. Plans: [charmotion.app/pricing](https://charmotion.app/pricing).
+Guide search works without an account. Logo concepts and video exports use nothing. AI designs, character animations, logo animation builds and game characters use credits from your Charmotion plan (failed or stopped builds give them back), and the assistant asks before each one. Plans: [charmotion.app/pricing](https://charmotion.app/pricing).
 
 ## Things to ask
 
 - Design a friendly cloud mascot for my weather app, then make its animation set.
 - Animate my logo as a launch animation for my iOS app. It should feel calm and premium.
 - Add my Charmotion character Puff to this React app.
+- Make a small knight with a sword for my Three.js game and add it to the project.
 - Export MP4 and transparent WebM videos of my newest set.
 
 ## Sharing your image
